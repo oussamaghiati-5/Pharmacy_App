@@ -12,7 +12,7 @@ import java.util.Map;
 import java.util.concurrent.ExecutionException;
 
 @Repository
-@RequiredArgsConstructor
+@RequiredArgsConstructor //Lombok annotation that automatically generates a constructor for your class, but only including the fields that are required
 public class UserRepository {
 
     private final Firestore firestore;

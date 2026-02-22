@@ -20,5 +20,5 @@ public class ApiResponse<T> {
         this.message = message;
         this.data = data;
         this.timestamp = LocalDateTime.now();
-    }
+    } // we add this constructor to generate the case where we donnot specify the date at the arguments (the all args constructor won't work).
 }

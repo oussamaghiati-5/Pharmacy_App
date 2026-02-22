@@ -2,14 +2,14 @@ package com.pharmfinder.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import lombok.AllArgsConstructor;
-import lombok.Data;
+import lombok.Data; // to make the code shorter and cleaner.
 import lombok.NoArgsConstructor;
 
 import java.util.Date;
 
-@Data
+@Data 
 @NoArgsConstructor
-@AllArgsConstructor
+@AllArgsConstructor // mekas the class much shorter, we don't have to write : getters, setters, constructors, to our class ...
 public class User {
     private String id;
     private String email;
